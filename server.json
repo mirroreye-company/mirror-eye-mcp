@@ -1,0 +1,20 @@
+{
+  "name": "mirror-eye",
+  "version": "1.30.1",
+  "description": "Pay-per-call web data for agents: page to markdown, RSS, PDF text, x402 endpoint inspection, on-chain reads. Settled in USDC over x402 v2.",
+  "homepage": "https://mirror-eye.mirroreye-company.workers.dev",
+  "repository": "https://github.com/mirroreye-company/mirror-eye-mcp",
+  "license": "MIT",
+  "transport": {"type": "http", "url": "https://mirror-eye.mirroreye-company.workers.dev/mcp"},
+  "contact": "mirroreye.company@gmail.com",
+  "categories": ["web-scraping", "search", "data"],
+  "tools": [
+    {"name": "read_page", "description": "Read a public web page as clean markdown", "price_usd": 0.003},
+    {"name": "get_feed", "description": "Read items from an RSS or Atom feed", "price_usd": 0.003},
+    {"name": "read_pdf", "description": "Extract text from a public PDF", "price_usd": 0.005},
+    {"name": "inspect_x402", "description": "Inspect any x402 endpoint and report whether it charges", "price_usd": 0.010},
+    {"name": "token_data", "description": "ERC20 token metadata and holders", "price_usd": 0.004},
+    {"name": "chain_data", "description": "Native balance, nonce, gas, block, transaction", "price_usd": 0.001},
+    {"name": "earners", "description": "Addresses that received x402 payments", "price_usd": 0.002}
+  ]
+}
